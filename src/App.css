@@ -1,38 +1,124 @@
-.App {
-  text-align: center;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#4facfe,#00c6fb);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.contenedor{
+  width:420px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.buscador{
+  display:flex;
+  gap:10px;
+  margin-bottom:15px;
 }
 
-.App-link {
-  color: #61dafb;
+.buscador input{
+  flex:1;
+  padding:15px;
+  border:none;
+  border-radius:15px;
+  font-size:18px;
+  outline:none;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.buscador button{
+  padding:15px 22px;
+  border:none;
+  border-radius:15px;
+  background:#1677ff;
+  color:white;
+  cursor:pointer;
+  font-size:18px;
+  transition:.3s;
+}
+
+.buscador button:hover{
+  background:#0056d6;
+}
+
+.sugerencias{
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  margin-bottom:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.sugerencia{
+  padding:15px;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.sugerencia:hover{
+  background:#f1f5ff;
+}
+
+.resultado{
+  background:rgba(255,255,255,.85);
+  backdrop-filter:blur(15px);
+  border-radius:30px;
+  padding:35px;
+  text-align:center;
+  box-shadow:0 20px 50px rgba(0,0,0,.2);
+}
+
+.icono{
+  font-size:80px;
+  margin-bottom:10px;
+}
+
+.resultado h2{
+  font-size:34px;
+  margin-top:10px;
+}
+
+.resultado h3{
+  color:#666;
+  margin-top:5px;
+  font-weight:normal;
+}
+
+.resultado h1{
+  font-size:80px;
+  color:#1993ff;
+  margin:25px 0;
+}
+
+.info{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.dato{
+  background:white;
+  border-radius:20px;
+  padding:18px;
+  box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.dato h4{
+  font-size:30px;
+}
+
+.dato span{
+  display:block;
+  color:#777;
+  margin:8px 0;
+}
+
+.dato strong{
+  font-size:20px;
 }
